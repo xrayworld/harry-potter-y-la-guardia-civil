@@ -1,26 +1,21 @@
- 
+<div align="center">
 
+# HARRY POTTER Y LA GUARDIA CIVIL • Youtube video:
 
-> Open this page at [https://xrayworld.github.io/harry-potter-y-la-guardia-civil/](https://xrayworld.github.io/harry-potter-y-la-guardia-civil/)
+<a href='https://youtu.be/qPQreGS-GJo' target='_blank'>
+   <img src='./src/readme_images/readme_0.jpeg' alt='Harry Potter y La Guardia Civil - Videogame' width='100%'>
+</a>
 
-## Use as Extension
+## Hacer click para ver el videojuego ( <a href='[https://youtu.be/pGJH-AfDbjQ](https://youtu.be/qPQreGS-GJo)' target='_blank'>https://youtu.be/qPQreGS-GJo</a> )
 
-This repository can be added as an **extension** in MakeCode.
+<br><br>
 
-* open [https://arcade.makecode.com/](https://arcade.makecode.com/)
-* click on **New Project**
-* click on **Extensions** under the gearwheel menu
-* search for **https://github.com/xrayworld/harry-potter-y-la-guardia-civil** and import
+<img src='./src/readme_images/readme_1.png' alt='Harry Potter y La Guardia Civil - Videogame' width='100%'>
+<img src='./src/readme_images/readme_2.png' alt='Harry Potter y La Guardia Civil - Videogame' width='100%'>
+<img src='./src/readme_images/readme_3.png' alt='Harry Potter y La Guardia Civil - Videogame' width='100%'>
+<img src='./src/readme_images/readme_4.png' alt='Harry Potter y La Guardia Civil - Videogame' width='100%'>
+<img src='./src/readme_images/readme_5.png' alt='Harry Potter y La Guardia Civil - Videogame' width='100%'>
+<img src='./src/readme_images/readme_6.png' alt='Harry Potter y La Guardia Civil - Videogame' width='100%'>
+<img src='./src/readme_images/readme_7.png' alt='Harry Potter y La Guardia Civil - Videogame' width='100%'>
 
-## Edit this project
-
-To edit this repository in MakeCode.
-
-* open [https://arcade.makecode.com/](https://arcade.makecode.com/)
-* click on **Import** then click on **Import URL**
-* paste **https://github.com/xrayworld/harry-potter-y-la-guardia-civil** and click import
-
-#### Metadata (used for search, rendering)
-
-* for PXT/arcade
-<script src="https://makecode.com/gh-pages-embed.js"></script><script>makeCodeRender("{{ site.makecode.home_url }}", "{{ site.github.owner_name }}/{{ site.github.repository_name }}");</script>
+</div>
